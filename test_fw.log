@@ -1,0 +1,11 @@
+Dec 16 14:01:02 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.15 SrcPort=51204 DstIP=203.0.113.10 DstPort=443 Proto=TCP Action=Permit Bytes=14280
+Dec 16 14:01:03 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49811 DstIP=198.51.100.66 DstPort=4444 Proto=TCP Action=Permit Bytes=1280
+Dec 16 14:01:04 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49812 DstIP=10.10.20.89 DstPort=445 Proto=TCP Action=Permit Bytes=64
+Dec 16 14:01:04 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49813 DstIP=10.10.20.90 DstPort=445 Proto=TCP Action=Permit Bytes=64
+Dec 16 14:01:04 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49814 DstIP=10.10.20.91 DstPort=445 Proto=TCP Action=Permit Bytes=64
+Dec 16 14:01:05 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.42 SrcPort=53011 DstIP=203.0.113.25 DstPort=443 Proto=TCP Action=Permit Bytes=89400
+Dec 16 14:01:05 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49815 DstIP=10.10.30.10 DstPort=445 Proto=TCP Action=Permit Bytes=64
+Dec 16 14:01:05 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49816 DstIP=10.10.30.11 DstPort=445 Proto=TCP Action=Permit Bytes=64
+Dec 16 14:01:08 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49820 DstIP=198.51.100.66 DstPort=4444 Proto=TCP Action=Permit Bytes=1310
+Dec 16 14:01:13 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.88 SrcPort=49825 DstIP=198.51.100.66 DstPort=4444 Proto=TCP Action=Permit Bytes=1295
+Dec 16 14:01:15 FW-Core %%01SEC/4/SESSION: SrcIP=10.10.20.15 SrcPort=51290 DstIP=114.114.114.114 DstPort=53 Proto=UDP Action=Permit Bytes=92
